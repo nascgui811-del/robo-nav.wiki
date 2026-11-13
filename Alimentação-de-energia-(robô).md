@@ -1,5 +1,6 @@
 
-<img width="640" height="396" alt="Captura de tela 2026-11-05 221503" src="https://github.com/user-attachments/assets/582e25fe-77e8-47aa-a98f-a38661eb8de7" />
+<img width="640" height="384" alt="Captura de tela 2026-11-12 194526" src="https://github.com/user-attachments/assets/bd9e31e0-7ec3-44a4-ac3c-48ee2edc6bf2" />
+
 
 
 
